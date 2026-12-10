@@ -261,6 +261,8 @@ Contributions to this list are welcome. See [CONTRIBUTING.md](./CONTRIBUTING.md)
 
 [Alex1990/tiny-oss](https://github.com/Alex1990/tiny-oss) `MIT` - A tiny object storage SDK focused on uploading.
 
+[orgShtora/s3poly](https://github.com/orgShtora/s3poly) `MIT` - Streaming XChaCha20-Poly1305 encryption and S3/R2 multipart upload helpers using libsodium secretstream.
+
 [↑ Back to top](#table-of-contents)
 
 
