@@ -9,7 +9,7 @@ Contributions to this list are welcome. See [CONTRIBUTING.md](./CONTRIBUTING.md)
 
 ## Table of contents
 
-- [Storage clients & tools](#storage-clients--tools) `35`
+- [Storage clients & tools](#storage-clients--tools) `36`
 - [Proxies & gateways](#proxies--gateways) `11`
 - [Backup, recovery & synchronization](#backup-recovery--synchronization) `19`
 - [Development & integrations](#development--integrations) `47`
@@ -91,6 +91,8 @@ Contributions to this list are welcome. See [CONTRIBUTING.md](./CONTRIBUTING.md)
 [ashwathstephen/sairo](https://github.com/ashwathstephen/sairo) `Apache-2.0` - Self-hosted S3 storage browser with cost intelligence, optimization recommendations, and AI-powered analytics. Works with AWS, MinIO, R2, Wasabi, and any S3-compatible endpoint.
 
 [guicamest/GDuplicate-Finder](https://github.com/guicamest/GDuplicate-Finder) - GDuplicate Finder - A Groovy way to find duplicates among your computer and network shares!
+
+[Nubbo](https://nubbo.app/) `Proprietary` - Take control of your object storage. One workspace for all your S3-compatible storage, on your own or with your team.
 
 [↑ Back to top](#table-of-contents)
 
