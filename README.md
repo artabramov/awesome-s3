@@ -92,7 +92,7 @@ Contributions to this list are welcome. See [CONTRIBUTING.md](./CONTRIBUTING.md)
 
 [guicamest/GDuplicate-Finder](https://github.com/guicamest/GDuplicate-Finder) - GDuplicate Finder - A Groovy way to find duplicates among your computer and network shares!
 
-[Nubbo](https://nubbo.app/) `Proprietary` - Take control of your object storage. One workspace for all your S3-compatible storage, on your own or with your team.
+[Nubbo](https://nubbo.app/) `Proprietary / SaaS` - Browser-based client for S3-compatible storage (Amazon S3, Cloudflare R2, Backblaze B2, Wasabi, DigitalOcean Spaces and others) with share links and file requests. Free plan available.
 
 [↑ Back to top](#table-of-contents)
 
